@@ -1,0 +1,2 @@
+# Stock-Market-Learning-Course-with-Live-Market-Practice
+If you want to gain real confidence in the stock market, a trading education with practical market sessions is the most effective way to learn, as it combines theoretical knowledge with hands-on experience in live market conditions. A Stock Market Learning Course with Live Market Practice allows beginners and intermediate traders to understand 
